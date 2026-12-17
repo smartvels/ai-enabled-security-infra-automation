@@ -1,6 +1,6 @@
-fastapi==0.142.1
-starlette==1.7.0
-uvicorn==0.54.0
+fastapi==0.165.0
+starlette==1.10.0
+uvicorn==0.55.0
 requests==2.34.2
-python-dotenv==1.2.3
+python-dotenv==1.2.4
 defusedxml==0.7.1
