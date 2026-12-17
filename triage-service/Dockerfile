@@ -4,7 +4,7 @@
 # - Runs as an unprivileged, non-login user (never root)
 # - Healthcheck for orchestrators
 # Next hardening step: pin the base image by digest and let Dependabot update it.
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
